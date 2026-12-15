@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a useful improvement to Scorepath
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What user problem should this solve?
+      description: Explain the current limitation and who it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would a good solution look like?
+      description: Describe the behavior you want, not only the implementation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and score integrity
+      options:
+        - label: This request does not depend on collecting credentials or generating artificial GitHub activity.
+          required: true
